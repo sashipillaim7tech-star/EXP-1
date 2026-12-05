@@ -41,14 +41,16 @@ b.  KCL:
 CIRCUIT DIAGRAM:
 
 CIRCUIT DIAGRAM:
-
-
 a.   KVL:
+<img width="1600" height="1040" alt="WhatsApp Image 2026-12-05 at 22 25 11" src="https://github.com/user-attachments/assets/4ccabc93-7c1a-4829-8a43-84743a7108aa" />
+
  <img width="1920" height="1080" alt="Screenshot (8)" src="https://github.com/user-attachments/assets/52835888-6b1f-4e41-976a-c76f6db93a31" />
 
 
 
 b.  KCL:
+<img width="1600" height="1358" alt="WhatsApp Image 2026-12-05 at 22 27 22" src="https://github.com/user-attachments/assets/5f790d09-ee74-48cd-85f3-4f2e3cc21ea3" />
+
  <img width="1917" height="990" alt="image" src="https://github.com/user-attachments/assets/4e9e2f24-d7c9-40fe-a24d-e279e36c26e7" />
 
 
